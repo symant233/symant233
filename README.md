@@ -31,10 +31,10 @@
 <!--START_SECTION:waka-->
 
 ```html
-TypeScript   16 hrs 38 mins        ###################======   75.81 %
-Less         2 hrs 31 mins         ###======================   11.54 %
-Markdown     1 hr 55 mins          ##=======================   08.79 %
-Other        17 mins               =========================   01.29 %
+TypeScript   14 hrs 32 mins        #####################====   84.34 %
+Markdown     2 hrs 3 mins          ###======================   11.97 %
+JavaScript   11 mins               =========================   01.11 %
+Python       10 mins               =========================   00.98 %
 ```
 
 <!--END_SECTION:waka-->
